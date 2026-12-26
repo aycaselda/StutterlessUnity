@@ -13,6 +13,8 @@ Assets/Stutterless/Scripts/   Unity uygulaması (C#)
   Screens/   Menü, profil, kalibrasyon, ayarlar, sonuç, ilerleme, veli paneli
   Games/     Sıcak Hava Balonu, Mum, Yelkenli, Melodiden Konuşmaya
 Assets/StreamingAssets/audio/ Melodiden Konuşmaya ses kayıtları
+Assets/Scenes, Settings       Unity sahnesi ve URP ayarları
+Packages/, ProjectSettings/   Unity paket ve proje ayarları
 python/                       İlk prototip (Tkinter oyunları ve Matplotlib sensör grafiği)
 KURULUM.md                    Unity kurulum ve kullanım rehberi
 ```
@@ -36,12 +38,14 @@ PIN korumalı veli/terapist paneli (grafikler, CSV dışa aktarma) bulunur.
 
 ## Unity ile çalıştırma
 
-1. Unity Hub'da **Unity 6 (6000.x)** ile yeni bir **Universal 2D** projesi oluşturun ya da bu depoyu proje klasörü olarak açın.
-2. `Assets/Stutterless` klasörü projede olsun.
-3. `Project Settings > Player > Api Compatibility Level` ayarını **.NET Framework** yapın (seri port için).
-4. Herhangi bir sahnede **Play**'e basın. Uygulama kendini kurar.
+Depo tam bir Unity projesidir (Unity **6000.7.1f1**, Universal 2D).
 
-Sensör olmadan **Klavye** ya da **Simülasyon** modunda denenebilir. Ayrıntılar için [KURULUM.md](KURULUM.md).
+1. Depoyu indirin (GitHub Desktop: **File → Clone repository**).
+2. Unity Hub → **Add → Add project from disk** → depo klasörünü seçin. İlk açılış birkaç dakika sürebilir.
+3. `Assets/Scenes/SampleScene` sahnesini açıp **Play**'e basın. Uygulama kendini kurar.
+
+Seri port için gereken **.NET Framework** ayarı projede açık. Sensör olmadan **Klavye** ya da **Simülasyon** modunda denenebilir.
+Ayrıntılar için [KURULUM.md](KURULUM.md).
 
 ## Python prototipi
 
