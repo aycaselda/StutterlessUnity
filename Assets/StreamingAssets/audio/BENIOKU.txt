@@ -1,0 +1,7 @@
+Melodiden Konuşmaya ses kayıtları bu klasöre konur (WAV, mono, 44100 Hz, 16-bit):
+
+1-1.wav  1-2.wav  1-3.wav   -> "Küçük tilki kapıyı açtı."
+2-1.wav  2-2.wav  2-3.wav   -> "Minik kuş mavi dala kondu."
+3-1.wav  3-2.wav  3-3.wav   -> "Ada bahçede bir yıldız buldu."
+
+-1: melodiyle   -2: konuşmaya yakın, hafif ezgili   -3: sakin günlük konuşma
